@@ -456,3 +456,6 @@ https://www.youtube.com/watch?v=lVfBH81AJnw
 https://www.youtube.com/watch?v=uA7Et8VGUAw
 https://www.youtube.com/watch?v=Mp3_wZoZ3vs
 https://www.youtube.com/watch?v=5G_V7PPGppo
+https://community.shopify.com/t/how-are-you-handling-undeliverable-addresses-po-box-carrier-restrictions-before-checkout/615359
+https://community.shopify.com/t/shopify-merchants-what-do-you-do-when-your-stocktake-doesnt-match-shopify-inventory/734238
+https://community.shopify.com/t/shopify-pos-returns-how-do-you-keep-inventory-accurate-after-refunds/734606
